@@ -28,7 +28,7 @@ Because `.unl` files only store the network topology and saved device configurat
 1. **Download or clone this repository:**
    - Click **Code** → **Download ZIP**, or run:
      ```bash
-     git clone <your-repo-url>
+     git clone <https://github.com/yashkashid25-26-eng/Cisco-Labs-using-Pnet/tree/main>
      ```
 2. **Open the PNETLab web UI** in your browser (e.g., `http://<your-pnetlab-ip>`).
 3. In the **Workspace**, click the **Import** icon (the arrow pointing *down* into a tray).
